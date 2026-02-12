@@ -32,8 +32,8 @@ $ whoami
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thtskaran&theme=transparent&utcOffset=5.5" alt="commit times" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thtskaran&theme=transparent" alt="languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thtskaran&theme=transparent" alt="top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thtskaran&theme=transparent" alt="stats" />
 </p>
 
 ---
@@ -42,5 +42,6 @@ $ whoami
   <a href="https://x.com/thtskaran"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/thtskaran"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://linkedin.com/in/thtskaran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://karanprasad.com"><img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
   <a href="mailto:hello@karanprasad.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
