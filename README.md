@@ -15,8 +15,6 @@ $ whoami
 - **[claude-skills](https://github.com/thtskaran/claude-skills)** — Battle-tested skills for hardening vibe-coded projects
 - **[AFOptimizer](https://github.com/thtskaran/AFOptimizer)** — Anime video enhancement using optical flow & SSIM
 - **[obvix-wellness](https://github.com/thtskaran/obvix-wellness)** — Safety-first emotional AI companion with RAG + crisis detection
-- **[sanskritayam](https://github.com/thtskaran/sanskritayam)** — Programming language inspired by Sanskrit (born from a meme)
-
 ### Stack
 
 `Python` `TypeScript` `Node.js` `PyTorch` `AWS` `Docker` `Next.js` `FastAPI`
