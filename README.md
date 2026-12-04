@@ -25,7 +25,7 @@ More at **[karanprasad.com](https://karanprasad.com)**.
 
 ### Range
 
-`Python` `TypeScript` `PyTorch` `FastAPI` `Next.js` `Docker` `AWS` `Azure` · agentic systems · LLM evaluation · offensive security · scraping at scale · embedded and hardware tinkering · video editing and VFX (I ran a Hindi mobile-editing channel at 14)
+`Python` `TypeScript` `PyTorch` `FastAPI` `Next.js` `Docker` `AWS` `Azure` · agentic systems · LLM evaluation · offensive security · scraping at scale · embedded and hardware tinkering ·
 
 ### On GitHub
 
